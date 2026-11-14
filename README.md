@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/vedantxy/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/vedantxy/leetcode_solutions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/vedantxy/leetcode_solutions/tree/master/0057-insert-interval) |
+| [0136-single-number](https://github.com/vedantxy/leetcode_solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/vedantxy/leetcode_solutions/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vedantxy/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/vedantxy/leetcode_solutions/tree/master/0189-rotate-array) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/vedantxy/leetcode_solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/vedantxy/leetcode_solutions/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/vedantxy/leetcode_solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/vedantxy/leetcode_solutions/tree/master/0389-find-the-difference) |
